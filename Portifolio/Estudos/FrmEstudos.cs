@@ -9,7 +9,7 @@ namespace Portifolio
     {
         private Dictionary<string, string> estudos; // Dicionário para armazenar os conteúdos e seus caminhos de execução
 
-        public FrmEstudos()
+        public FrmEstudos() 
         {
             InitializeComponent();
             CarregarEstudos(); // Carrega os conteúdos de estudo no ComboBox
