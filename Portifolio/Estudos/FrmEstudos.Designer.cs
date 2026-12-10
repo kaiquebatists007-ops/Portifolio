@@ -48,12 +48,12 @@
             this.cbConteudo.FormattingEnabled = true;
             this.cbConteudo.Location = new System.Drawing.Point(124, 28);
             this.cbConteudo.Name = "cbConteudo";
-            this.cbConteudo.Size = new System.Drawing.Size(161, 21);
+            this.cbConteudo.Size = new System.Drawing.Size(320, 21);
             this.cbConteudo.TabIndex = 1;
             // 
             // btnExecutar
             // 
-            this.btnExecutar.Location = new System.Drawing.Point(300, 28);
+            this.btnExecutar.Location = new System.Drawing.Point(450, 28);
             this.btnExecutar.Name = "btnExecutar";
             this.btnExecutar.Size = new System.Drawing.Size(75, 23);
             this.btnExecutar.TabIndex = 2;
@@ -65,7 +65,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(407, 71);
+            this.ClientSize = new System.Drawing.Size(553, 73);
             this.Controls.Add(this.btnExecutar);
             this.Controls.Add(this.cbConteudo);
             this.Controls.Add(this.label1);
